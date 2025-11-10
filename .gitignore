@@ -177,3 +177,6 @@ docs/
 
 # Examples for development
 examples/dev/*
+# Dev helpers
+/quick_check.py
+/demo_interrupt.py
